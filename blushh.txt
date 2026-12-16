@@ -1,1 +1,1 @@
-this is a new favebook app
+Developed a full-stack Facebook clone web application designed to replicate core social networking functionalities with a responsive, modern user interface. The platform enables users to create personalized profiles, send and accept friend requests, publish text and media posts, and interact in real time through likes, comments, and live feeds. Built with a focus on seamless user experience and scalable architecture, this project demonstrates proficiency in frontend UI design, user authentication, and dynamic database management.
